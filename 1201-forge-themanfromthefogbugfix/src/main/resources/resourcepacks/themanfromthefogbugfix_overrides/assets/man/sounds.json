@@ -1,0 +1,38 @@
+{
+  "forest_ambient": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "man:loud-silence-75803",
+        "stream": true
+      }
+    ]
+  },
+  "long_whisper": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "man:long_whisper",
+        "stream": true
+      }
+    ]
+  },
+  "safety_instructions": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "man:safety_instructions_1",
+        "stream": true
+      }
+    ]
+  },
+  "ritual": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "man:creepy-ambient-7539_1",
+        "stream": true
+      }
+    ]
+  }
+}

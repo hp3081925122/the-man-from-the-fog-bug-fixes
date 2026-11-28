@@ -1,0 +1,26 @@
+# Gradle & build artifacts
+**/build/
+**/.gradle/
+**/run/
+**/run-gametest/
+**/out/
+*.log
+*.hprof
+hs_err_pid*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Release scratch
+curseforge/release*/
